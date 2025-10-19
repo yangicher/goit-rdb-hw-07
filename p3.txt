@@ -1,0 +1,1 @@
+SELECT id, date, UNIX_TIMESTAMP(date) as unix_timestamp FROM orders;
